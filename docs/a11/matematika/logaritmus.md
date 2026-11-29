@@ -65,7 +65,8 @@ $$
 5^{\log_{5}7} &= 7 \\
 8^{log_{8}15} &= 15 \\
 10\lg^{23} &= 23 \\
-3^{log_{3}(-2)} &= \text{Negatiív szám nem állhat a } \log \text{ mögött} \\
+3^{log_{3}(-2)} &= \text{Negatiív szám nem állhat a } \log \text{ mögött} \\[2em]
+\log_{3}\a = 2 \\
 \end{aligned}
 $$
 
