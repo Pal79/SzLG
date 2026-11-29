@@ -66,7 +66,14 @@ $$
 8^{log_{8}15} &= 15 \\
 10\lg^{23} &= 23 \\
 3^{log_{3}(-2)} &= \text{Negatiív szám nem állhat a } \log \text{ mögött} \\[2em]
-\log_{3}\a = 2 \\
+\log_{3}a &= 2 \quad a = 9 \\
+\log_{5}b &= 3 \quad b = 125 \\
+\log_{4}c &= -2 \quad c = 4^{-2} = \frac{1}{4^{2}} = \frac{1}{16} \\
+\log_{9}x &= 0 \quad x = 1 \\
+\lg d &= 0.5 \quad d = 10^{0.5} = 10^{\frac{1}{2}} = \sqrt{10} \\
+\lg y &= -3 \quad y = 0.001 \\
+\lg f &= 4 \quad f = 10000 \\
+\log_{100}h &= -\frac{1}{2} \quad h = 0.1 \\[2em]
 \end{aligned}
 $$
 
