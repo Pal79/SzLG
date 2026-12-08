@@ -181,6 +181,38 @@ Péterváron halt meg.
 
 ### Bűn és bűnhődés
 
+#### Keletkezése
+Az író szibériai száműzetése idején tervezte el, hogy az értelmiségi bűnöző típusáról fog írni, később pedig regényt tervezett írni az alkohol által tönkretett családokról, e két témát kapcsolta össze a regényben.
+- `Típusa`: eszmeregény
+- `Stílusa`: realista
+- `Hangneme`: tárgyilagos; a főhős belső monológja zaklatott
+- `Szerkezete`: polifonikus, vagy többszólamú, a főszereplők egy-egy szólamot képviselnek, ezek egyenrangúak, de egymástól különbözőek.
+
+#### Raszkolnyikov eszméje
+szerinte az emberek két csoportra oszthatók, vannak a közönséges és vannak nem közönséges, vagyis rendkívüli emberek. Az alsóbbrendűek közönségesek, arra valók, hogy szaporodjanak és magához hasonlót hozzon létre, legyen engedelmes, mert nincs joga, hogy áthágja a törvényeket. Ezzel szemben a nem közönséges embernek joga van lelkiismeret furdalás nélkül átlépni bizonyos akadályokon, de csak abban az esetben ha az egész emberiség számára üdvös eszméjét másképpen megvalósítani nem tudja. A rendkívüli emberek az emberiség jótevői és előrevivői, mint például Napóleon, mindnyájan törvényszegők voltak és nem riadtak vissza a vérontástól akkor sem ha csak vér árán tudtak elérni céljukhoz, az ilyen embereknek tehát joguk van a bűnhöz.
+
+## Tolsztoj (1828-1910)
+Jasznajapolnaja-ban született arisztokrata családban.  
+1837-ben a család moszkvába költözött, hogy a gyerekek tanulhassanak  
+1844-ben az egyetemen keleti nyelveket tanul, de hamarosan átiratkozott jogra, de tanulmányait nem fejezte be  
+1847-ben visszatért szülőhelyére, gazdasága modernizálásával foglalkozott, de a parasztok ellenállása miatt nem sikerült, majd Pétervárra utazott, de vizsgái letétele után visszatárt Janszajapoljana-ra, ahol egy ideig a vidéki földesurak vidám mulatozós életét élte.  
+1851-ben változtatni akart életmódján, Kaukázusba utazott, belépett a hadseregbe és részt vett a harcokban.  
+1852 Gyermekkor, 54 Serdülőkor és 57 Ifjúság - önéletrajzi elemekkel átszőtt regények. Nagy sikert aratott  
+1854 Krim-be vezényelték részt vett a Szevasztopoli csatában, eleste után Pétervárra utazott, majd szülőhelyére - Szevaszopoli elbeszélések  
+1857 fél éves nyugat-európai utazásra indult, de csalódottan tért vissza. Visszatérve elhatározta, hogy átalakítja a nép és saját életét is. Iskolát alapított parasztgyerekek számára.  
+1860-1861 ismét nyugat-európai utazás, Londonba is eljutott  
+1862-ben megnősült egy nála 16 évvel fiatalabb nőt vett el és 15 gyerekük született
+
+### Művei
+- 1860-1869 Háború és béke
+- 1873-1877 Anna Kareninak
+- 1889-1899 Feltámadás
+
+1891-ben lemondott művei kiadásának jogairól, vagyonát szétosztotta, mintha már nem is élne.  
+1910 októberében összecsomagolt és orvosa kíséretében titokban elhagyta családját, egy vasútállomáson le kellett szállnia mert megbetegedett, az állomásfőnök lakásán halt meg.
+
+### Iván Iljics halála
+
 ---
 
 [Vissza](../irodalom.md)
