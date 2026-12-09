@@ -235,18 +235,19 @@ Jasznajapolnaja-ban született arisztokrata családban.
    - Geraszim - az inas
 
 
-1. rész - Ivan Iljics a ravatalon, a családtagok és a kollégák felvonultatása, részvétlensége, önzése
-2. rész - Ivan Iljics élettörténete:
-   - 2.3. fejezet: Ivan I. élete, tipikus csinovnyik sors: felfelé a ranglétrán, csúcspont Pétervárra helyezik bírónak, jelentéktelen baleset: leesik a létráról
-   - 4.-6. fejezet: 
+- `1.rész` - Ivan Iljics a ravatalon, a családtagok és a kollégák felvonultatása, részvétlensége, önzése
+- `2.rész` - Ivan Iljics élettörténete:
+   - `2.-3.fejezet`: Ivan I. élete, tipikus csinovnyik sors: felfelé a ranglétrán, csúcspont Pétervárra helyezik bírónak, jelentéktelen baleset: leesik a létráról
+   - `4.-6.fejezet`: 
       - a betegség kialakulásának és súlyosbodásának folyamata
       -  menekülési kísérletek, hárítás, önáltatás, harag, elkeseredés, rádöbbenés a halálra
       - teszi hanyatlásával párhuzamosan megkezdődik lelki fejlődése
-   - 7.-11. fejezet:
+   - `7.-11.fejezet`:
       - Ivan Iljics a betegágyon
       - a testi fájdalom mellé erkölcsi szenvedés társul "hazugság körülötte és benne"
       - a haldokló kínjai: gyónás
-   - 12. fejezet az utolsó 3 nap a szenvedés mélypontja az utolsó óra a megvilágosodás, megtisztulás, megbékélés és végül halál  
+   - `12.fejezet`:
+      - az utolsó 3 nap a szenvedés mélypontja az utolsó óra a megvilágosodás, megtisztulás, megbékélés és végül halál  
 
 - Értelemezése: Tolsztoj szerint a lélek fokozatosan teljesedik ki, születéstől a halálig, ezzel ellentétben a test fokozatosan bomlik egészen a halál általi megsemmisülésig
 - A kisregény az élet és halál bonyolult kapcsolatáról szól, arról, hogyan nem szabad és hogy kellene élni, erre az ember gyakran csak a halál küszöbén ébred rá, amikor már késő. A szeretet az egymás iránti önfeláldozás és részvét ad értelmet az emberi létnek. "Mindenkinek a halála összefügg azzal, ahogyan élt"
