@@ -212,6 +212,44 @@ Jasznajapolnaja-ban született arisztokrata családban.
 1910 októberében összecsomagolt és orvosa kíséretében titokban elhagyta családját, egy vasútállomáson le kellett szállnia mert megbetegedett, az állomásfőnök lakásán halt meg.
 
 ### Iván Iljics halála
+- `Keletkezése`: az alapötletet a valóság adta.  
+1881-ben egy bírósági tag meghalt, Tolsztoj házának közelében.  
+1884-ben kezdte és 1886-ban fejezte be az írását.  
+- `Műfaja`: kisregény
+- `Stílusa`: realista
+- `Hangneme`: tárgyilagos
+- `Témája`: Ivan Iljics élete és halála, élet és halál összefüggése  
+
+- `Regényidő`: kronologikusan az 1. fejezet a 12. után következne, az 1. fejezetben Ivan Iljics munkatársai újságból értesülnek, hogy a pár hete gyengélkedő kollégájuk elhunyt.  
+- A 2. 3. fejezet 43 év élettörténetét meséli el, a 4. fejezettől mutatja be bő egy év történetét, betegségtől a haláláig.  
+
+`Regénytér`: 2. 3. fejezet Pétervár, gyermek és ifjúkor, vidéki városok szolgálati helyei, Pétervár karrierje csúcsa  
+4. fejezettől egyre szűkülő Pétervári otthona: szalon, dolgozószoba, betegágy  
+
+- `Szereplők`:
+   - Iván Iljics - törvényszéki bíró
+   - Praszkovja Fjodorovna - felesége
+   - Liza - a lányuk
+   - Vászja - fiuk
+   - Fjodor Petrovics Petriscsev - lányuk jövendőbelije
+   - Geraszim - az inas
+
+
+1. rész - Ivan Iljics a ravatalon, a családtagok és a kollégák felvonultatása, részvétlensége, önzése
+2. rész - Ivan Iljics élettörténete:
+   - 2.3. fejezet: Ivan I. élete, tipikus csinovnyik sors: felfelé a ranglétrán, csúcspont Pétervárra helyezik bírónak, jelentéktelen baleset: leesik a létráról
+   - 4.-6. fejezet: 
+      - a betegség kialakulásának és súlyosbodásának folyamata
+      -  menekülési kísérletek, hárítás, önáltatás, harag, elkeseredés, rádöbbenés a halálra
+      - teszi hanyatlásával párhuzamosan megkezdődik lelki fejlődése
+   - 7.-11. fejezet:
+      - Ivan Iljics a betegágyon
+      - a testi fájdalom mellé erkölcsi szenvedés társul "hazugság körülötte és benne"
+      - a haldokló kínjai: gyónás
+   - 12. fejezet az utolsó 3 nap a szenvedés mélypontja az utolsó óra a megvilágosodás, megtisztulás, megbékélés és végül halál  
+
+- Értelemezése: Tolsztoj szerint a lélek fokozatosan teljesedik ki, születéstől a halálig, ezzel ellentétben a test fokozatosan bomlik egészen a halál általi megsemmisülésig
+- A kisregény az élet és halál bonyolult kapcsolatáról szól, arról, hogyan nem szabad és hogy kellene élni, erre az ember gyakran csak a halál küszöbén ébred rá, amikor már késő. A szeretet az egymás iránti önfeláldozás és részvét ad értelmet az emberi létnek. "Mindenkinek a halála összefügg azzal, ahogyan élt"
 
 ---
 
